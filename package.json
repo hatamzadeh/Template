@@ -1,7 +1,7 @@
 {
-  "name": "persian-frontend-boilerplate",
+  "name": "persian-frontend-template",
   "version": "1.0.0",
-  "description": "یک فرانت‌اند خام و قابل استفاده مجدد برای پروژه‌های React با پشتیبانی کامل از RTL و طراحی مدرن",
+  "description": "یک قالب کامل و حرفه‌ای فرانت‌اند برای پروژه‌های React با پشتیبانی کامل از RTL، کامپوننت‌های پیشرفته داشبورد و طراحی مدرن",
   "keywords": [
     "react",
     "typescript",
