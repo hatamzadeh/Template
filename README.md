@@ -1,46 +1,324 @@
-# Getting Started with Create React App
+# 🎨 Persian Frontend Boilerplate
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+یک فرانت‌اند خام و قابل استفاده مجدد برای پروژه‌های React با پشتیبانی کامل از RTL و طراحی مدرن.
 
-## Available Scripts
+## ✨ ویژگی‌ها
 
-In the project directory, you can run:
+- ✅ **React 18 + TypeScript** - آخرین نسخه React با پشتیبانی کامل TypeScript
+- ✅ **Tailwind CSS** - فریمورک CSS مدرن و قابل تنظیم
+- ✅ **RTL Support** - پشتیبانی کامل از راست به چپ
+- ✅ **Dark Mode** - حالت تاریک و روشن
+- ✅ **Framer Motion** - انیمیشن‌های زیبا و روان
+- ✅ **Responsive Design** - طراحی واکنش‌گرا برای تمام دستگاه‌ها
+- ✅ **Component Library** - مجموعه کامپوننت‌های آماده
+- ✅ **Modern UI/UX** - طراحی مدرن و کاربرپسند
+- ✅ **Persian Typography** - فونت‌های فارسی بهینه
+- ✅ **Accessibility** - استانداردهای دسترسی
 
-### `npm start`
+## 🚀 شروع سریع
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+### نصب وابستگی‌ها
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+```bash
+npm install
+```
 
-### `npm test`
+### اجرای پروژه
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+npm start
+```
 
-### `npm run build`
+پروژه در آدرس `http://localhost:3000` اجرا می‌شود.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### ساخت برای تولید
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+npm run build
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📁 ساختار پروژه
 
-### `npm run eject`
+```
+src/
+├── components/          # کامپوننت‌های قابل استفاده مجدد
+│   ├── common/         # کامپوننت‌های مشترک
+│   │   ├── Button.tsx
+│   │   ├── Input.tsx
+│   │   ├── Modal.tsx
+│   │   ├── DataTable.tsx
+│   │   ├── Card.tsx
+│   │   └── index.ts
+│   └── ui/             # کامپوننت‌های UI
+│       ├── StatusBadge.tsx
+│       ├── LoadingSpinner.tsx
+│       └── index.ts
+├── contexts/           # Context های React
+│   └── ThemeContext.tsx
+├── layouts/            # Layout های مختلف
+│   └── MainLayout.tsx
+├── pages/              # صفحات اصلی
+│   └── HomePage.tsx
+├── types/              # تعریف انواع TypeScript
+│   └── index.ts
+├── utils/              # توابع کمکی
+├── hooks/              # Custom Hooks
+├── App.tsx
+└── index.css
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## 🎨 سیستم طراحی
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### رنگ‌ها
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+```css
+/* Primary Colors */
+--primary-500: #3b82f6;  /* آبی اصلی */
+--primary-600: #2563eb;  /* آبی تیره */
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+/* Secondary Colors */
+--secondary-500: #a855f7; /* بنفش اصلی */
+--secondary-600: #9333ea; /* بنفش تیره */
 
-## Learn More
+/* Status Colors */
+--success-500: #22c55e;   /* سبز */
+--warning-500: #f59e0b;   /* زرد */
+--error-500: #ef4444;     /* قرمز */
+--info-500: #3b82f6;      /* آبی */
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### فونت‌ها
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- **Vazir** - فونت اصلی فارسی
+- **Vazirmatn** - فونت جایگزین فارسی
+- **System Fonts** - فونت‌های سیستم
+
+## 🧩 کامپوننت‌های موجود
+
+### Button
+
+```tsx
+import { Button } from './components/common';
+
+<Button variant="primary" size="md" loading={false}>
+  دکمه
+</Button>
+```
+
+### Input
+
+```tsx
+import { Input, FormField } from './components/common';
+
+<FormField label="نام" required error="خطا">
+  <Input placeholder="نام خود را وارد کنید" />
+</FormField>
+```
+
+### Modal
+
+```tsx
+import { Modal, ModalHeader, ModalBody, ModalFooter } from './components/common';
+
+<Modal isOpen={isOpen} onClose={onClose} title="عنوان">
+  <ModalBody>
+    محتوای مودال
+  </ModalBody>
+  <ModalFooter>
+    <Button onClick={onClose}>بستن</Button>
+  </ModalFooter>
+</Modal>
+```
+
+### DataTable
+
+```tsx
+import { DataTable } from './components/common';
+
+const columns = [
+  { key: 'name', title: 'نام', dataIndex: 'name' },
+  { key: 'email', title: 'ایمیل', dataIndex: 'email' },
+];
+
+<DataTable 
+  data={users} 
+  columns={columns} 
+  searchable 
+  pagination={paginationConfig}
+/>
+```
+
+### Card
+
+```tsx
+import { Card, CardHeader, CardBody, CardFooter } from './components/common';
+
+<Card hover clickable>
+  <CardHeader>
+    <h3>عنوان کارت</h3>
+  </CardHeader>
+  <CardBody>
+    محتوای کارت
+  </CardBody>
+</Card>
+```
+
+## 🌙 Dark Mode
+
+```tsx
+import { useTheme } from './contexts/ThemeContext';
+
+const { theme, toggleTheme, setTheme } = useTheme();
+
+// تغییر حالت
+toggleTheme();
+
+// تنظیم حالت خاص
+setTheme('dark');
+```
+
+## 🎭 انیمیشن‌ها
+
+```tsx
+import { motion } from 'framer-motion';
+
+<motion.div
+  initial={{ opacity: 0, y: 20 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.5 }}
+>
+  محتوای انیمیشن‌دار
+</motion.div>
+```
+
+## 📱 Responsive Design
+
+```css
+/* Mobile First */
+@media (min-width: 640px) { /* sm */ }
+@media (min-width: 768px) { /* md */ }
+@media (min-width: 1024px) { /* lg */ }
+@media (min-width: 1280px) { /* xl */ }
+```
+
+## ♿ Accessibility
+
+- پشتیبانی از Screen Reader
+- Navigation با کیبورد
+- Focus States مناسب
+- ARIA Labels
+
+## 🔧 تنظیمات
+
+### Tailwind Config
+
+```javascript
+// tailwind.config.js
+module.exports = {
+  content: ['./src/**/*.{js,jsx,ts,tsx}'],
+  darkMode: 'class',
+  theme: {
+    extend: {
+      fontFamily: {
+        'iran-sans': ['Vazir', 'Vazirmatn', 'sans-serif'],
+      },
+      // ... سایر تنظیمات
+    },
+  },
+}
+```
+
+### TypeScript Config
+
+```json
+{
+  "compilerOptions": {
+    "target": "es5",
+    "lib": ["dom", "dom.iterable", "es6"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "noFallthroughCasesInSwitch": true,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx"
+  }
+}
+```
+
+## 📦 وابستگی‌ها
+
+### اصلی
+
+- `react` - کتابخانه اصلی React
+- `react-dom` - DOM renderer
+- `typescript` - TypeScript support
+
+### UI و استایل
+
+- `tailwindcss` - فریمورک CSS
+- `@tailwindcss/forms` - استایل‌های فرم
+- `@tailwindcss/typography` - استایل‌های تایپوگرافی
+
+### انیمیشن و تعامل
+
+- `framer-motion` - انیمیشن‌ها
+- `lucide-react` - آیکون‌ها
+
+### روتینگ
+
+- `react-router-dom` - مدیریت مسیرها
+
+## 🚀 استقرار
+
+### Vercel
+
+```bash
+npm install -g vercel
+vercel
+```
+
+### Netlify
+
+```bash
+npm run build
+# آپلود فولدر build
+```
+
+### GitHub Pages
+
+```bash
+npm install --save-dev gh-pages
+npm run build
+npx gh-pages -d build
+```
+
+## 🤝 مشارکت
+
+1. Fork کنید
+2. Branch جدید بسازید (`git checkout -b feature/amazing-feature`)
+3. تغییرات را commit کنید (`git commit -m 'Add amazing feature'`)
+4. Branch را push کنید (`git push origin feature/amazing-feature`)
+5. Pull Request ایجاد کنید
+
+## 📄 لایسنس
+
+این پروژه تحت لایسنس MIT منتشر شده است.
+
+## 📞 پشتیبانی
+
+برای سوالات و پشتیبانی:
+
+- 📧 Email: support@example.com
+- 💬 Discord: [لینک سرور]
+- 📱 Telegram: [@username]
+
+---
+
+**ساخته شده با ❤️ برای جامعه توسعه‌دهندگان ایرانی**
